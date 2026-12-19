@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="winter">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | Md Junayed Portfolio</title>
+  <meta name="description" content="Biography, existing clients, and technical skill profile of Md Junayed." />
+  <meta name="keywords" content="about Md Junayed, biography, web developer skills, clients" />
+  <meta name="author" content="Md Junayed" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="About Me | Md Junayed Portfolio" />
+  <meta property="og:description" content="Biography, existing clients, and technical skill profile of Md Junayed." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Md Junayed",
+    "email": "mdjunayed601@gmail.com",
+    "jobTitle": "Web Developer & Software Engineer",
+    "description": "Biography, existing clients, and technical skill profile of Md Junayed.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Responsive Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold text-primary hover:bg-base-200">Junayed.dev</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+          <li><a href="about.html" class="hover:text-primary transition-colors active font-semibold">About</a></li>
+          <li><a href="portfolio.html" class="hover:text-primary transition-colors">Portfolio</a></li>
+          <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+          <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm hover:scale-105 transition-transform">Hire Me</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="bg-base-200 border-b border-base-300 py-12 px-4">
+      <div class="max-w-7xl mx-auto">
+        <h1 class="text-3xl md:text-4xl font-bold">About Me</h1>
+        <p class="text-base-content/70 mt-2">Personal biography, client history, and technical skill profile.</p>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div>
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="Md Junayed portrait" class="rounded-box shadow-sm w-full object-cover h-72" loading="lazy" />
+        </div>
+        <div class="md:col-span-2 space-y-4">
+          <h2 class="text-2xl font-bold">Personal Biography</h2>
+          <p class="text-base-content/80">
+            I am Md Junayed, a passionate web developer with an academic background in Computer Science and Engineering (CSE). I focus on designing straightforward, accessible, and responsive websites using HTML5, CSS3, Tailwind CSS, DaisyUI, and vanilla JavaScript.
+          </p>
+          <p class="text-base-content/80">
+            Over the past few years, I have collaborated with startups, educational initiatives, and local businesses to turn their ideas into clean, fast-loading web experiences without unnecessary complexity.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="badge badge-outline">Location: Jurain Khandokar Road, Dhaka, Bangladesh</span>
+            <span class="badge badge-outline">Role: Frontend Web Developer</span>
+            <span class="badge badge-outline">Availability: Open for Projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider max-w-7xl mx-auto px-4"></div>
+
+    <section class="max-w-7xl mx-auto px-4 py-10">
+      <h2 class="text-2xl font-bold mb-6">Existing Clients</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="card bg-base-200 border border-base-300 text-center p-6">
+          <p class="font-bold text-lg">Dhaka Craft Co.</p>
+          <p class="text-xs text-base-content/60">E-Commerce Catalog</p>
+        </div>
+        <div class="card bg-base-200 border border-base-300 text-center p-6">
+          <p class="font-bold text-lg">EduTrack BD</p>
+          <p class="text-xs text-base-content/60">Course Portal</p>
+        </div>
+        <div class="card bg-base-200 border border-base-300 text-center p-6">
+          <p class="font-bold text-lg">GreenLeaf Agro</p>
+          <p class="text-xs text-base-content/60">Info Hub Website</p>
+        </div>
+        <div class="card bg-base-200 border border-base-300 text-center p-6">
+          <p class="font-bold text-lg">Metro Clinic</p>
+          <p class="text-xs text-base-content/60">Appointment Landing</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider max-w-7xl mx-auto px-4"></div>
+
+    <section class="max-w-7xl mx-auto px-4 py-10">
+      <h2 class="text-2xl font-bold mb-6">Skill Information</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1"><span>HTML5 &amp; Semantic Markup</span><span>95%</span></div>
+            <progress class="progress progress-primary w-full" value="95" max="100"></progress>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1"><span>Tailwind CSS &amp; DaisyUI</span><span>90%</span></div>
+            <progress class="progress progress-primary w-full" value="90" max="100"></progress>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1"><span>JavaScript (ES6+)</span><span>82%</span></div>
+            <progress class="progress progress-primary w-full" value="82" max="100"></progress>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1"><span>Responsive Web Design</span><span>92%</span></div>
+            <progress class="progress progress-secondary w-full" value="92" max="100"></progress>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1"><span>Git &amp; Version Control</span><span>80%</span></div>
+            <progress class="progress progress-secondary w-full" value="80" max="100"></progress>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1"><span>Basic SEO &amp; Accessibility</span><span>85%</span></div>
+            <progress class="progress progress-secondary w-full" value="85" max="100"></progress>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Available on all pages with Live Date & Time) -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <nav class="grid grid-flow-col gap-4 text-sm">
+      <a href="index.html" class="link link-hover hover:text-primary">Home</a>
+      <a href="about.html" class="link link-hover hover:text-primary">About</a>
+      <a href="portfolio.html" class="link link-hover hover:text-primary">Portfolio</a>
+      <a href="services.html" class="link link-hover hover:text-primary">Services</a>
+      <a href="contact.html" class="link link-hover hover:text-primary">Contact</a>
+    </nav>
+    <aside>
+      <p class="font-semibold">Md Junayed — Personal Portfolio</p>
+      <p class="text-xs text-base-content/70">Live Date &amp; Time: <span id="liveDateTime" class="font-medium text-base-content">Loading...</span></p>
+      <p class="text-xs text-base-content/60">&copy; 2026 Md Junayed. All rights reserved.</p>
+    </aside>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

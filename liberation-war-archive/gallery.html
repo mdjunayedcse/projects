@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photographs Gallery | Liberation War Archive</title>
+  <meta name="description" content="Curated gallery of photographs from the 1971 Liberation War with zoom preview and download options." />
+  <meta name="keywords" content="Liberation War photos, 1971 Bangladesh gallery, historical photography" />
+  <meta name="author" content="Liberation War Archive" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Photographs Gallery | Liberation War Archive" />
+  <meta property="og:description" content="Curated gallery of photographs from the 1971 Liberation War with zoom preview and download options." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "Curated gallery of photographs from the 1971 Liberation War with zoom preview and download options.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html" class="active">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-lg md:text-xl font-bold text-primary">Liberation War Archive</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="interviews.html">Interviews</a></li>
+          <li><a href="gallery.html" class="active">Photographs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Contribute</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-bold">Photographs Gallery</h1>
+          <p class="text-base-content/70 mt-1">Curated archival images organized by events, locations, and themes. Click any image to zoom or download.</p>
+        </div>
+
+        <div class="join flex-wrap" role="group" aria-label="Filter photographs by category">
+          <button type="button" class="btn btn-sm join-item btn-primary photo-filter" data-filter="all">All</button>
+          <button type="button" class="btn btn-sm join-item photo-filter" data-filter="events">Events</button>
+          <button type="button" class="btn btn-sm join-item photo-filter" data-filter="locations">Locations</button>
+          <button type="button" class="btn btn-sm join-item photo-filter" data-filter="themes">Themes</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Photo 1 -->
+        <article class="card bg-base-100 border border-base-300 shadow-sm photo-card" data-category="locations">
+          <figure class="h-56 bg-base-200 cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1623689046286-01d812cc8bad?auto=format&fit=crop&w=1000&q=80" alt="National Martyrs Memorial in Savar, Bangladesh" class="w-full h-full object-cover zoom-trigger" data-title="National Martyrs' Memorial (Jatiyo Smriti Soudho)" loading="lazy" />
+          </figure>
+          <div class="card-body p-4">
+            <div class="flex justify-between items-center">
+              <h2 class="font-semibold text-base">National Martyrs' Memorial</h2>
+              <span class="badge badge-sm badge-ghost">Locations</span>
+            </div>
+            <p class="text-xs text-base-content/70">Savar, Dhaka — Dedicated to the martyrs of 1971.</p>
+            <div class="card-actions justify-end mt-2">
+              <button type="button" class="btn btn-xs btn-outline zoom-btn" data-src="https://images.unsplash.com/photo-1623689046286-01d812cc8bad?auto=format&fit=crop&w=1400&q=90" data-title="National Martyrs' Memorial">Zoom</button>
+              <a href="https://images.unsplash.com/photo-1623689046286-01d812cc8bad?auto=format&fit=crop&w=1400&q=90" download="national-martyrs-memorial.jpg" target="_blank" rel="noopener" class="btn btn-xs btn-primary">Download</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Photo 2 -->
+        <article class="card bg-base-100 border border-base-300 shadow-sm photo-card" data-category="themes">
+          <figure class="h-56 bg-base-200 cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1000&q=80" alt="Historic flag symbolism representing independence" class="w-full h-full object-cover zoom-trigger" data-title="Spirit of Independence" loading="lazy" />
+          </figure>
+          <div class="card-body p-4">
+            <div class="flex justify-between items-center">
+              <h2 class="font-semibold text-base">Spirit of Independence</h2>
+              <span class="badge badge-sm badge-ghost">Themes</span>
+            </div>
+            <p class="text-xs text-base-content/70">Symbol of sovereignty and national unity.</p>
+            <div class="card-actions justify-end mt-2">
+              <button type="button" class="btn btn-xs btn-outline zoom-btn" data-src="https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1400&q=90" data-title="Spirit of Independence">Zoom</button>
+              <a href="https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1400&q=90" download="spirit-of-independence.jpg" target="_blank" rel="noopener" class="btn btn-xs btn-primary">Download</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Photo 3 -->
+        <article class="card bg-base-100 border border-base-300 shadow-sm photo-card" data-category="events">
+          <figure class="h-56 bg-base-200 cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1000&q=80" alt="Archival library and historic manuscripts" class="w-full h-full object-cover zoom-trigger" data-title="Archival Manuscripts &amp; Records" loading="lazy" />
+          </figure>
+          <div class="card-body p-4">
+            <div class="flex justify-between items-center">
+              <h2 class="font-semibold text-base">Wartime Publications</h2>
+              <span class="badge badge-sm badge-ghost">Events</span>
+            </div>
+            <p class="text-xs text-base-content/70">Preserved newspapers, leaflets, and dispatches.</p>
+            <div class="card-actions justify-end mt-2">
+              <button type="button" class="btn btn-xs btn-outline zoom-btn" data-src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1400&q=90" data-title="Wartime Publications">Zoom</button>
+              <a href="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1400&q=90" download="wartime-publications.jpg" target="_blank" rel="noopener" class="btn btn-xs btn-primary">Download</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Built-in DaisyUI Modal for Image Zoom -->
+    <dialog id="zoomModal" class="modal">
+      <div class="modal-box max-w-4xl">
+        <form method="dialog">
+          <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2" aria-label="Close zoom modal">✕</button>
+        </form>
+        <h3 id="zoomTitle" class="font-bold text-lg mb-3">Image Preview</h3>
+        <img id="zoomImage" src="" alt="Zoomed archive photograph" class="w-full max-h-[70vh] object-contain rounded-box bg-base-200" />
+        <div class="modal-action">
+          <a id="zoomDownload" href="" download target="_blank" rel="noopener" class="btn btn-primary btn-sm">Download Full Image</a>
+          <form method="dialog"><button class="btn btn-sm">Close</button></form>
+        </div>
+      </div>
+      <form method="dialog" class="modal-backdrop"><button>close</button></form>
+    </dialog>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Liberation War Archive of Bangladesh (1971)</p>
+      <p class="text-sm text-base-content/70">Preserving historical documents, testimonies, and photographs for future generations. &copy; 2026 Liberation War Archive.</p>
+    </aside>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

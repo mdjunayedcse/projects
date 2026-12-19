@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pest Control & IPM | Agricultural Information Hub</title>
+  <meta name="description" content="Identify common pests and diseases with integrated pest management (IPM) strategies." />
+  <meta name="keywords" content="pest control, IPM, integrated pest management, organic remedies, aphids, stem borers" />
+  <meta name="author" content="Agricultural Information Hub" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Pest Control & IPM | Agricultural Information Hub" />
+  <meta property="og:description" content="Identify common pests and diseases with integrated pest management (IPM) strategies." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Agricultural Information Hub",
+    "description": "Identify common pests and diseases with integrated pest management (IPM) strategies.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="guides.html">Farming Guides</a></li>
+            <li><a href="crops.html">Crop Details</a></li>
+            <li><a href="pests.html" class="active">Pest Control</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold text-primary">AgriHub</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="guides.html">Farming Guides</a></li>
+          <li><a href="crops.html">Crop Details</a></li>
+          <li><a href="pests.html" class="active">Pest Control</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Ask an Expert</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="mb-8">
+        <h1 class="text-3xl md:text-4xl font-bold">Pest Control &amp; Integrated Pest Management (IPM)</h1>
+        <p class="text-base-content/70 mt-1">Identify common threats to crops, trees, and livestock, and apply sustainable control methods.</p>
+      </div>
+
+      <div class="overflow-x-auto border border-base-300 rounded-box mb-8">
+        <table class="table table-zebra">
+          <thead>
+            <tr>
+              <th>Pest / Disease</th>
+              <th>Affects</th>
+              <th>Key Symptoms</th>
+              <th>Organic / Biological Control</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="font-semibold">Aphids</td>
+              <td>Vegetables &amp; Crops</td>
+              <td>Curled leaves, sticky honeydew, clusters on new shoots</td>
+              <td>Ladybugs, lacewings, neem oil or mild insecticidal soap spray</td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Stem Borers</td>
+              <td>Grains (Rice/Maize)</td>
+              <td>"Dead heart" in young shoots, white empty panicles</td>
+              <td>Pheromone traps, <em>Trichogramma</em> wasps, remove stubble after harvest</td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Powdery Mildew</td>
+              <td>Fruits &amp; Trees</td>
+              <td>White powdery coating on leaves, buds, and young fruit</td>
+              <td>Prune for airflow, sulfur or baking soda + oil spray, avoid overhead watering</td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Ticks &amp; Mites</td>
+              <td>Livestock</td>
+              <td>Itching, hair loss, anemia, attached parasites on ears/neck</td>
+              <td>Clean dry bedding, rotational grazing, neem-based washes, vet-guided dips</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card bg-base-200 border border-base-300">
+          <div class="card-body">
+            <h2 class="card-title text-base">1. Preventive Measures</h2>
+            <ul class="list-disc list-inside text-sm space-y-1 text-base-content/80">
+              <li>Rotate crops every season to break pest life cycles.</li>
+              <li>Use certified, disease-resistant seed varieties.</li>
+              <li>Maintain clean field borders and proper plant spacing.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card bg-base-200 border border-base-300">
+          <div class="card-body">
+            <h2 class="card-title text-base">2. Biological &amp; Organic Controls</h2>
+            <ul class="list-disc list-inside text-sm space-y-1 text-base-content/80">
+              <li>Encourage beneficial predators (birds, ladybugs, spiders).</li>
+              <li>Apply neem oil, garlic-chili extract, or BT (<em>Bacillus thuringiensis</em>).</li>
+              <li>Install yellow sticky traps and pheromone lures.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card bg-base-200 border border-base-300">
+          <div class="card-body">
+            <h2 class="card-title text-base">3. Monitoring &amp; Early Detection</h2>
+            <ul class="list-disc list-inside text-sm space-y-1 text-base-content/80">
+              <li>Scout fields weekly, checking the undersides of leaves.</li>
+              <li>Treat localized hotspots immediately before outbreaks spread.</li>
+              <li>Keep a simple log of pest sightings and treatments used.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Agricultural Information Hub (AgriHub)</p>
+      <p class="text-sm text-base-content/70">Practical resources for farmers and agriculture enthusiasts. &copy; 2026 AgriHub.</p>
+    </aside>
+  </footer>
+</body>
+</html>

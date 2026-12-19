@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="garden">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Blooming Oasis</title>
+  <meta name="description" content="Chat with a Plant Specialist, email Blooming Oasis, or follow us on social media.">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="min-h-screen flex flex-col bg-base-100 text-base-content">
+  <div class="bg-neutral text-neutral-content text-xs text-center py-1">Today: <span id="datetime"></span></div>
+  <header class="sticky top-0 z-50 bg-base-100 shadow-sm">
+    <div class="navbar max-w-7xl mx-auto px-4">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"><li><a href="../index.html" class="">Home</a></li><li><a href="../pages/product.html" class="">Products</a></li><li><a href="../pages/about.html" class="">About Us</a></li><li><a href="../pages/contact.html" class="active" aria-current="page">Contact Us</a></li></ul>
+        </div>
+        <a href="../index.html" class="btn btn-ghost text-xl text-primary">🪴 Blooming Oasis</a>
+      </div>
+      <div class="navbar-end"><a href="../pages/product.html" class="btn btn-primary btn-sm">Shop Monstera</a></div>
+    </div>
+    <nav class="hidden lg:block bg-base-200" aria-label="Main navigation"><ul class="menu menu-horizontal w-full p-0 font-medium"><li class="flex-1"><a href="../index.html" class="justify-center hover:bg-primary hover:text-primary-content">Home</a></li><li class="flex-1"><a href="../pages/product.html" class="justify-center hover:bg-primary hover:text-primary-content">Products</a></li><li class="flex-1"><a href="../pages/about.html" class="justify-center hover:bg-primary hover:text-primary-content">About Us</a></li><li class="flex-1"><a href="../pages/contact.html" class="justify-center hover:bg-primary hover:text-primary-content active" aria-current="page">Contact Us</a></li></ul></nav>
+  </header>
+  <main id="main" class="flex-1">
+<section class="bg-base-200 py-10"><div class="max-w-7xl mx-auto px-4"><h1 class="text-3xl md:text-4xl font-bold">Contact Us</h1><p class="mt-2 max-w-3xl">Chat with a Plant Specialist, email us, or follow us for plant tips.</p></div></section><section class="max-w-7xl mx-auto px-4 py-10"><div class="grid gap-6 lg:grid-cols-2"><div><div class="card bg-base-200"><div class="card-body">
+  <h2 class="card-title">Live chat with a Plant Specialist</h2>
+  <p class="text-xs">Demo chat: replies are automated. Connect a live chat service to talk to real specialists.</p>
+  <div id="chat-log" class="h-64 overflow-y-auto bg-base-100 rounded-box p-3" aria-live="polite">
+    <div class="chat chat-start"><div class="chat-bubble">Hi! I am your Plant Specialist. Ask me about watering, light or pets.</div></div>
+  </div>
+  <form id="chat-form" class="join w-full">
+    <input type="text" id="chat-input" class="input input-bordered join-item w-full" placeholder="Type your plant question" required aria-label="Chat message">
+    <button type="submit" class="btn btn-primary join-item">Send</button>
+  </form>
+</div></div></div><div><form id="contact-form" class="card bg-base-200"><div class="card-body">
+  <h2 class="card-title">Send us a message</h2>
+  <label class="form-control w-full"><div class="label"><span class="label-text">Name</span></div><input type="text" name="name" class="input input-bordered w-full" required autocomplete="name"></label>
+  <label class="form-control w-full"><div class="label"><span class="label-text">Email</span></div><input type="email" name="email" class="input input-bordered w-full" required autocomplete="email"></label>
+  <label class="form-control w-full"><div class="label"><span class="label-text">Message</span></div><textarea name="message" class="textarea textarea-bordered h-28" required></textarea></label>
+  <div class="card-actions justify-end"><button type="submit" class="btn btn-primary">Send message</button></div>
+</div></form>
+<dialog id="confirm-modal" class="modal"><div class="modal-box"><h3 class="font-bold text-lg">Message sent</h3>
+  <p class="py-3">Thank you for contacting Blooming Oasis. We will reply to your email soon.</p>
+  <div class="modal-action"><form method="dialog"><button class="btn btn-primary">Close</button></form></div></div></dialog><div class="alert mt-6"><span>General inquiries: <a class="link link-primary" href="mailto:hello@bloomingoasis.example">hello@bloomingoasis.example</a></span></div></div></div></section><section class="max-w-7xl mx-auto px-4 pt-0 pb-12"><h2 class="text-2xl font-bold mb-4">Follow Blooming Oasis</h2><div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"><div class="card bg-base-200"><div class="card-body"><h3 class="card-title">Instagram</h3><p>Daily plant care tips and short reels.</p><div class="card-actions"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-primary btn-sm">Visit Instagram</a></div></div></div><div class="card bg-base-200"><div class="card-body"><h3 class="card-title">YouTube</h3><p>Behind-the-scenes at our greenhouse and packing room.</p><div class="card-actions"><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-primary btn-sm">Visit YouTube</a></div></div></div><div class="card bg-base-200"><div class="card-body"><h3 class="card-title">Pinterest</h3><p>Styling ideas for shelves, stands and corners.</p><div class="card-actions"><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-primary btn-sm">Visit Pinterest</a></div></div></div><div class="card bg-base-200"><div class="card-body"><h3 class="card-title">Facebook</h3><p>Community group for plant questions and photos.</p><div class="card-actions"><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-primary btn-sm">Visit Facebook</a></div></div></div></div></section>
+  </main>
+  <footer class="footer footer-center bg-base-200 text-base-content p-6">
+    <nav class="grid grid-flow-col gap-4"><a class="link link-hover" href="../index.html">Home</a><a class="link link-hover" href="../pages/product.html">Products</a><a class="link link-hover" href="../pages/about.html">About Us</a><a class="link link-hover" href="../pages/contact.html">Contact Us</a></nav>
+    <p>© 2026 Blooming Oasis. Online plant store (demo project). Photos: Wikimedia Commons, <a class="link" href="../images/CREDITS.txt">image credits</a>.</p>
+  </footer>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+</body>
+</html>

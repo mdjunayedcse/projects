@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documents | Liberation War Archive</title>
+  <meta name="description" content="Catalog of historical documents from the 1971 Liberation War including declarations, treaties, and official correspondence." />
+  <meta name="keywords" content="Proclamation of Independence, Instrument of Surrender, Blood Telegram, 1971 documents" />
+  <meta name="author" content="Liberation War Archive" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Documents | Liberation War Archive" />
+  <meta property="og:description" content="Catalog of historical documents from the 1971 Liberation War including declarations, treaties, and official correspondence." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "Catalog of historical documents from the 1971 Liberation War including declarations, treaties, and official correspondence.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html" class="active">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-lg md:text-xl font-bold text-primary">Liberation War Archive</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="documents.html" class="active">Documents</a></li>
+          <li><a href="interviews.html">Interviews</a></li>
+          <li><a href="gallery.html">Photographs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Contribute</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-bold">Historical Documents</h1>
+          <p class="text-base-content/70 mt-1">Catalog of declarations, treaties, and official correspondence categorized by type and date.</p>
+        </div>
+
+        <div class="join flex-wrap" role="group" aria-label="Filter documents by type">
+          <button type="button" class="btn btn-sm join-item btn-primary doc-filter" data-filter="all">All</button>
+          <button type="button" class="btn btn-sm join-item doc-filter" data-filter="declaration">Declarations</button>
+          <button type="button" class="btn btn-sm join-item doc-filter" data-filter="treaty">Treaties</button>
+          <button type="button" class="btn btn-sm join-item doc-filter" data-filter="correspondence">Correspondence</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="card bg-base-100 border border-base-300 shadow-sm doc-card" data-category="declaration">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-primary badge-outline">Declaration</span>
+              <span class="text-xs text-base-content/60">April 10, 1971</span>
+            </div>
+            <h2 class="card-title mt-1">Proclamation of Independence</h2>
+            <p class="text-sm text-base-content/80">The formal legal proclamation issued by the Mujibnagar Government declaring Bangladesh a sovereign People's Republic.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="View details for Proclamation of Independence" />
+              <div class="collapse-title font-medium text-sm">View Full Document Details</div>
+              <div class="collapse-content text-sm space-y-1">
+                <p><strong>Publication Date:</strong> April 10, 1971 (ratified April 17, 1971 at Mujibnagar)</p>
+                <p><strong>Relevance:</strong> Constitutional foundation of independent Bangladesh</p>
+                <p><strong>Source:</strong> National Archives of Bangladesh / Mujibnagar Records</p>
+                <p class="pt-1 text-base-content/80">Affirmed equality, human dignity, and social justice for the people of Bangladesh, formally establishing the provisional wartime government.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm doc-card" data-category="treaty">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-secondary badge-outline">Treaty</span>
+              <span class="text-xs text-base-content/60">December 16, 1971</span>
+            </div>
+            <h2 class="card-title mt-1">Instrument of Surrender</h2>
+            <p class="text-sm text-base-content/80">Official written agreement marking the end of the Bangladesh Liberation War at Ramna Race Course, Dhaka.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="View details for Instrument of Surrender" />
+              <div class="collapse-title font-medium text-sm">View Full Document Details</div>
+              <div class="collapse-content text-sm space-y-1">
+                <p><strong>Publication Date:</strong> December 16, 1971 (4:31 PM)</p>
+                <p><strong>Relevance:</strong> Formal victory and end of armed conflict</p>
+                <p><strong>Source:</strong> Bangladesh Liberation War Museum Collection</p>
+                <p class="pt-1 text-base-content/80">Signed between the Joint Command of the Bangladesh-India Allied Forces and the Eastern Command of the Pakistan Armed Forces.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm doc-card" data-category="correspondence">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-accent badge-outline">Correspondence</span>
+              <span class="text-xs text-base-content/60">April 1971</span>
+            </div>
+            <h2 class="card-title mt-1">Blood Telegram (Dissent Channel Cable)</h2>
+            <p class="text-sm text-base-content/80">Diplomatic cable sent by U.S. Consul General Archer Blood and staff in Dhaka documenting the 1971 crackdown.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="View details for Blood Telegram" />
+              <div class="collapse-title font-medium text-sm">View Full Document Details</div>
+              <div class="collapse-content text-sm space-y-1">
+                <p><strong>Publication Date:</strong> April 6, 1971</p>
+                <p><strong>Relevance:</strong> International diplomatic testimony on 1971 atrocities</p>
+                <p><strong>Source:</strong> Declassified U.S. Department of State Archives</p>
+                <p class="pt-1 text-base-content/80">One of the most prominent acts of diplomatic dissent in history, highlighting the humanitarian crisis unfolding in East Pakistan.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm doc-card" data-category="correspondence">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-accent badge-outline">Correspondence</span>
+              <span class="text-xs text-base-content/60">August 1971</span>
+            </div>
+            <h2 class="card-title mt-1">Sector Commanders' Operational Dispatches</h2>
+            <p class="text-sm text-base-content/80">Field communications coordinating the 11 wartime sectors of the Mukti Bahini across Bangladesh.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="View details for Sector Commanders Dispatches" />
+              <div class="collapse-title font-medium text-sm">View Full Document Details</div>
+              <div class="collapse-content text-sm space-y-1">
+                <p><strong>Publication Date:</strong> July – November 1971</p>
+                <p><strong>Relevance:</strong> Strategic coordination of guerrilla and regular forces</p>
+                <p><strong>Source:</strong> Ministry of Liberation War Affairs Digital Archive</p>
+                <p class="pt-1 text-base-content/80">Details logistics, intelligence sharing, and strategic operations conducted between sector headquarters and the central command.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Liberation War Archive of Bangladesh (1971)</p>
+      <p class="text-sm text-base-content/70">Preserving historical documents, testimonies, and photographs for future generations. &copy; 2026 Liberation War Archive.</p>
+    </aside>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

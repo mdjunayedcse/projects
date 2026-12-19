@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Contribute | Liberation War Archive</title>
+  <meta name="description" content="Contact the Liberation War Archive administrators or contribute historical documents and photographs." />
+  <meta name="keywords" content="contribute 1971 archive, contact Liberation War Archive" />
+  <meta name="author" content="Liberation War Archive" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Contact & Contribute | Liberation War Archive" />
+  <meta property="og:description" content="Contact the Liberation War Archive administrators or contribute historical documents and photographs." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "Contact the Liberation War Archive administrators or contribute historical documents and photographs.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-lg md:text-xl font-bold text-primary">Liberation War Archive</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="interviews.html">Interviews</a></li>
+          <li><a href="gallery.html">Photographs</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Contribute</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="mb-8">
+        <h1 class="text-3xl md:text-4xl font-bold">Contact &amp; Contribute Materials</h1>
+        <p class="text-base-content/70 mt-1">Submit inquiries, share feedback, or upload historical documents and photographs from 1971.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2 card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <form id="contactForm" class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <label class="form-control w-full">
+                  <div class="label"><span class="label-text font-medium">Full Name *</span></div>
+                  <input type="text" id="name" placeholder="Enter your name" class="input input-bordered w-full" required />
+                </label>
+
+                <label class="form-control w-full">
+                  <div class="label"><span class="label-text font-medium">Email Address *</span></div>
+                  <input type="email" id="email" placeholder="you@example.com" class="input input-bordered w-full" required />
+                </label>
+              </div>
+
+              <label class="form-control w-full">
+                <div class="label"><span class="label-text font-medium">Subject *</span></div>
+                <select id="subject" class="select select-bordered w-full" required>
+                  <option value="" disabled selected>Select a subject</option>
+                  <option value="Contribute Material">Contribute Documents / Photographs</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="Research Request">Research / Citation Request</option>
+                  <option value="Feedback">Website Feedback / Correction</option>
+                </select>
+              </label>
+
+              <label class="form-control w-full">
+                <div class="label"><span class="label-text font-medium">Message *</span></div>
+                <textarea id="message" class="textarea textarea-bordered h-28" placeholder="Describe your inquiry or provide context for uploaded materials..." required></textarea>
+              </label>
+
+              <label class="form-control w-full">
+                <div class="label">
+                  <span class="label-text font-medium">Upload Document or Photograph (Optional)</span>
+                  <span class="label-text-alt">Images, PDF, DOC</span>
+                </div>
+                <input type="file" id="attachment" class="file-input file-input-bordered w-full" accept="image/*,.pdf,.doc,.docx" />
+              </label>
+
+              <button type="submit" class="btn btn-primary w-full md:w-auto">Submit Message</button>
+            </form>
+
+            <div id="formAlert" role="alert" class="alert alert-success mt-4 hidden">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 shrink-0 stroke-current" fill="none" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span id="formAlertText">Thank you! Your submission has been received.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card bg-base-200 border border-base-300 h-fit">
+          <div class="card-body space-y-4">
+            <h2 class="card-title text-lg">Archive Administration</h2>
+            <p class="text-sm text-base-content/80">For urgent research requests or large physical donations, contact our archivists directly.</p>
+
+            <div class="text-sm space-y-3">
+              <div>
+                <p class="font-semibold">Phone (Sun–Thu, 9 AM – 5 PM)</p>
+                <p class="text-base-content/80">+880 2-9140000</p>
+              </div>
+              <div>
+                <p class="font-semibold">Email</p>
+                <p class="text-base-content/80">archive@liberationwar1971.local</p>
+              </div>
+              <div>
+                <p class="font-semibold">Office Address</p>
+                <p class="text-base-content/80">Liberation War Archive Center, Agargaon, Dhaka</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Liberation War Archive of Bangladesh (1971)</p>
+      <p class="text-sm text-base-content/70">Preserving historical documents, testimonies, and photographs for future generations. &copy; 2026 Liberation War Archive.</p>
+    </aside>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

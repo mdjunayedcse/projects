@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Agricultural Information Hub</title>
+  <meta name="description" content="A comprehensive Agricultural Information Hub providing farming guides, crop details, IPM strategies, and expert contact." />
+  <meta name="keywords" content="agriculture, farming guides, crop details, pest control, IPM, organic farming" />
+  <meta name="author" content="Agricultural Information Hub" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Home | Agricultural Information Hub" />
+  <meta property="og:description" content="A comprehensive Agricultural Information Hub providing farming guides, crop details, IPM strategies, and expert contact." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Agricultural Information Hub",
+    "description": "A comprehensive Agricultural Information Hub providing farming guides, crop details, IPM strategies, and expert contact.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="guides.html">Farming Guides</a></li>
+            <li><a href="crops.html">Crop Details</a></li>
+            <li><a href="pests.html">Pest Control</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold text-primary">AgriHub</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="guides.html">Farming Guides</a></li>
+          <li><a href="crops.html">Crop Details</a></li>
+          <li><a href="pests.html">Pest Control</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Ask an Expert</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="hero bg-base-200 py-16 px-4 border-b border-base-300">
+      <div class="hero-content text-center max-w-3xl">
+        <div>
+          <span class="badge badge-primary badge-outline mb-4">Agricultural Information Hub</span>
+          <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Practical Knowledge for Modern Farming</h1>
+          <p class="py-6 text-base md:text-lg text-base-content/80">
+            A dedicated resource for farmers and agriculture enthusiasts. Explore step-by-step farming guides, detailed crop profiles, integrated pest management (IPM) strategies, and connect directly with agricultural advisors.
+          </p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <a href="guides.html" class="btn btn-primary">Explore Guides</a>
+            <a href="crops.html" class="btn btn-outline">View Crop Profiles</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Sections -->
+    <section class="max-w-7xl mx-auto px-4 py-14" aria-label="Featured sections">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-bold">Explore Our Resources</h2>
+        <p class="text-base-content/70 mt-2">Everything you need for productive, sustainable farming in one place.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Farming Guides</h3>
+            <p class="text-sm text-base-content/80">Step-by-step tutorials organized by season, crop type, and farming method to improve yield and sustainability.</p>
+            <div class="card-actions justify-end mt-4">
+              <a href="guides.html" class="btn btn-sm btn-outline btn-primary">Browse Guides &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Crop Details</h3>
+            <p class="text-sm text-base-content/80">Profiles for grains, fruits, vegetables, and cash crops covering soil needs, varieties, nutrition, and harvesting.</p>
+            <div class="card-actions justify-end mt-4">
+              <a href="crops.html" class="btn btn-sm btn-outline btn-primary">See Crops &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Pest Control (IPM)</h3>
+            <p class="text-sm text-base-content/80">Identify common crop, tree, and livestock pests with preventive measures, biological controls, and organic remedies.</p>
+            <div class="card-actions justify-end mt-4">
+              <a href="pests.html" class="btn btn-sm btn-outline btn-primary">Learn IPM &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="max-w-7xl mx-auto px-4 pb-12">
+      <div class="card bg-base-200 border border-base-300">
+        <div class="card-body flex-col md:flex-row items-center justify-between gap-4">
+          <div>
+            <h2 class="card-title text-2xl">Need Expert Advice?</h2>
+            <p class="text-sm text-base-content/80">Submit your question or upload a photo of your crop issue to our agricultural extension specialists.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary shrink-0">Contact an Expert</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Agricultural Information Hub (AgriHub)</p>
+      <p class="text-sm text-base-content/70">Practical resources for farmers and agriculture enthusiasts. &copy; 2026 AgriHub.</p>
+    </aside>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="garden">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Blooming Oasis</title>
+  <meta name="description" content="Blooming Oasis online plant store: Plant Matchmaker quiz, popular houseplants, curated collections and care guides.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="min-h-screen flex flex-col bg-base-100 text-base-content">
+  <div class="bg-neutral text-neutral-content text-xs text-center py-1">Today: <span id="datetime"></span></div>
+  <header class="sticky top-0 z-50 bg-base-100 shadow-sm">
+    <div class="navbar max-w-7xl mx-auto px-4">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="pages/product.html" class="">Products</a></li><li><a href="pages/about.html" class="">About Us</a></li><li><a href="pages/contact.html" class="">Contact Us</a></li></ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl text-primary">🪴 Blooming Oasis</a>
+      </div>
+      <div class="navbar-end"><a href="pages/product.html" class="btn btn-primary btn-sm">Shop Monstera</a></div>
+    </div>
+    <nav class="hidden lg:block bg-base-200" aria-label="Main navigation"><ul class="menu menu-horizontal w-full p-0 font-medium"><li class="flex-1"><a href="index.html" class="justify-center hover:bg-primary hover:text-primary-content active" aria-current="page">Home</a></li><li class="flex-1"><a href="pages/product.html" class="justify-center hover:bg-primary hover:text-primary-content">Products</a></li><li class="flex-1"><a href="pages/about.html" class="justify-center hover:bg-primary hover:text-primary-content">About Us</a></li><li class="flex-1"><a href="pages/contact.html" class="justify-center hover:bg-primary hover:text-primary-content">Contact Us</a></li></ul></nav>
+  </header>
+  <main id="main" class="flex-1">
+<section class="hero bg-base-200 py-14"><div class="hero-content text-center"><div class="max-w-2xl">
+  <h1 class="text-4xl font-bold">Bring a little jungle home</h1>
+  <p class="py-6">Healthy houseplants, simple care advice, and a quiz to match you with the right plant.</p>
+  <a href="#matchmaker" class="btn btn-primary">Take the Plant Matchmaker quiz</a>
+  <a href="pages/product.html" class="btn btn-outline ml-2">Shop Monstera</a>
+</div></div></section>
+<section class="max-w-7xl mx-auto px-4 py-10"><h2 id="matchmaker" class="text-2xl font-bold mb-4">Plant Matchmaker</h2><div class="grid gap-8 lg:grid-cols-2">
+  <form id="quiz-form" class="card bg-base-200"><div class="card-body">
+    <fieldset class="form-control"><legend class="font-semibold mb-1">1. How much sunlight does your space get?</legend>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="light" value="low" class="radio radio-primary" required><span class="label-text">Low (north window or far from a window)</span></label>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="light" value="medium" class="radio radio-primary"><span class="label-text">Medium (bright, indirect light)</span></label>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="light" value="bright" class="radio radio-primary"><span class="label-text">Bright (sunny window)</span></label>
+    </fieldset>
+    <fieldset class="form-control"><legend class="font-semibold mb-1">2. How much care can you give?</legend>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="care" value="1" class="radio radio-primary" required><span class="label-text">Easy (forgiving, water now and then)</span></label>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="care" value="2" class="radio radio-primary"><span class="label-text">Moderate (regular watering and checks)</span></label>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="care" value="3" class="radio radio-primary"><span class="label-text">Hands-on (happy to manage humidity and routine)</span></label>
+    </fieldset>
+    <fieldset class="form-control"><legend class="font-semibold mb-1">3. Do you have pets that may chew plants?</legend>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="pets" value="yes" class="radio radio-primary" required><span class="label-text">Yes, I need pet-friendly plants</span></label>
+      <label class="label cursor-pointer justify-start gap-3"><input type="radio" name="pets" value="no" class="radio radio-primary"><span class="label-text">No pets</span></label>
+    </fieldset>
+    <div class="card-actions justify-end"><button type="submit" class="btn btn-primary">Find my plants</button></div>
+  </div></form>
+  <div>
+    <h3 class="text-xl font-bold mb-3">Your matches</h3>
+    <div id="quiz-results" class="grid gap-4 sm:grid-cols-2" aria-live="polite"><p>Answer the three questions to see plants that suit you.</p></div>
+  </div>
+</div></section>
+<section class="max-w-7xl mx-auto px-4 py-10"><h2 class="text-2xl font-bold mb-4">Plant gallery</h2><div class="grid grid-cols-2 md:grid-cols-4 auto-rows-[8rem] md:auto-rows-[10rem] gap-2"><div class="col-span-2 row-span-2 overflow-hidden rounded-box"><img src="images/monstera.jpg" alt="Monstera leaves" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div><div class=" overflow-hidden rounded-box"><img src="images/boston-fern.jpg" alt="Boston fern" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div><div class=" overflow-hidden rounded-box"><img src="images/parlor-palm.jpg" alt="Parlor palm" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div><div class=" overflow-hidden rounded-box"><img src="images/calathea.jpg" alt="Calathea" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div><div class=" overflow-hidden rounded-box"><img src="images/peace-lily.jpg" alt="Peace lily" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div><div class="col-span-2 overflow-hidden rounded-box"><img src="images/pothos.jpg" alt="Pothos vines" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div><div class=" overflow-hidden rounded-box"><img src="images/aloe-vera.jpg" alt="Aloe vera" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div><div class=" overflow-hidden rounded-box"><img src="images/snake-plant.jpg" alt="Snake plant" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></div></div></section>
+<section class="max-w-7xl mx-auto px-4 py-10"><h2 class="text-2xl font-bold mb-4">Popular Houseplants</h2><div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4"><div class="card bg-base-100 shadow-md"><figure><img src="images/monstera.jpg" alt="Monstera deliciosa" width="600" height="400" loading="lazy" class="w-full h-48 object-cover"></figure><div class="card-body"><h3 class="card-title">Monstera deliciosa</h3><p>Bold split leaves and fast growth.</p><p class="font-semibold">From $24</p><div class="card-actions justify-end"><a href="pages/product.html" class="btn btn-primary btn-sm">View details</a></div></div></div><div class="card bg-base-100 shadow-md"><figure><img src="images/snake-plant.jpg" alt="Snake plant" width="600" height="400" loading="lazy" class="w-full h-48 object-cover"></figure><div class="card-body"><h3 class="card-title">Snake plant</h3><p>Upright, tough, and happy with little water.</p><p class="font-semibold">From $18</p><div class="card-actions justify-end"><a href="pages/product.html" class="btn btn-primary btn-sm">View details</a></div></div></div><div class="card bg-base-100 shadow-md"><figure><img src="images/pothos.jpg" alt="Golden pothos" width="600" height="400" loading="lazy" class="w-full h-48 object-cover"></figure><div class="card-body"><h3 class="card-title">Golden pothos</h3><p>Trailing vines that suit shelves and hanging pots.</p><p class="font-semibold">From $14</p><div class="card-actions justify-end"><a href="pages/product.html" class="btn btn-primary btn-sm">View details</a></div></div></div><div class="card bg-base-100 shadow-md"><figure><img src="images/spider-plant.jpg" alt="Spider plant" width="600" height="400" loading="lazy" class="w-full h-48 object-cover"></figure><div class="card-body"><h3 class="card-title">Spider plant</h3><p>Pet-friendly and easy to propagate.</p><p class="font-semibold">From $12</p><div class="card-actions justify-end"><a href="pages/product.html" class="btn btn-primary btn-sm">View details</a></div></div></div></div></section>
+<section class="max-w-7xl mx-auto px-4 py-10"><h2 class="text-2xl font-bold mb-4">Curated Collections</h2><div class="grid gap-6 md:grid-cols-3"><div class="card card-side bg-base-200 shadow-sm flex-col sm:flex-row"><figure class="sm:w-2/5"><img src="images/spider-plant.jpg" alt="Pet-Friendly Pack" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></figure><div class="card-body"><h3 class="card-title">Pet-Friendly Pack</h3><p>Spider plant, parlor palm and peperomia: plants listed as non-toxic to cats and dogs.</p></div></div><div class="card card-side bg-base-200 shadow-sm flex-col sm:flex-row"><figure class="sm:w-2/5"><img src="images/zz-plant.jpg" alt="Low-Light Starter Set" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></figure><div class="card-body"><h3 class="card-title">Low-Light Starter Set</h3><p>Snake plant, ZZ plant and pothos: tolerant plants for dim rooms and offices.</p></div></div><div class="card card-side bg-base-200 shadow-sm flex-col sm:flex-row"><figure class="sm:w-2/5"><img src="images/money-tree.jpg" alt="Bright Window Set" width="600" height="400" loading="lazy" class="w-full h-full object-cover"></figure><div class="card-body"><h3 class="card-title">Bright Window Set</h3><p>Aloe vera, money tree and monstera: plants that like strong, bright light.</p></div></div></div></section>
+<section class="max-w-7xl mx-auto px-4 py-10"><h2 class="text-2xl font-bold mb-4">Plant Care Guides</h2><div>
+<div class="collapse collapse-arrow bg-base-200 mb-2"><input type="radio" name="care_guides" checked><div class="collapse-title text-lg font-medium">Watering basics</div>
+<div class="collapse-content"><ul class="list-disc ml-5 space-y-1"><li>Check the soil with your finger before watering.</li><li>Water thoroughly until it drains, then empty the saucer.</li><li>Water less in winter when growth slows.</li><li>Yellow, soft leaves often point to too much water.</li></ul></div></div>
+<div class="collapse collapse-arrow bg-base-200 mb-2"><input type="radio" name="care_guides"><div class="collapse-title text-lg font-medium">Light guide</div>
+<div class="collapse-content"><ul class="list-disc ml-5 space-y-1"><li>Bright indirect light means a spot near a window without hot direct sun on the leaves.</li><li>Stretched stems and small leaves can mean too little light.</li><li>Rotate pots every few weeks for even growth.</li></ul></div></div>
+<div class="collapse collapse-arrow bg-base-200 mb-2"><input type="radio" name="care_guides"><div class="collapse-title text-lg font-medium">Repotting and soil</div>
+<div class="collapse-content"><ul class="list-disc ml-5 space-y-1"><li>Repot when roots circle the pot or come out of the drainage holes.</li><li>Choose a pot only slightly larger than the current one.</li><li>Use a well-draining potting mix and a pot with drainage holes.</li></ul></div></div>
+</div></section>
+<section class="max-w-7xl mx-auto px-4 py-10"><h2 class="text-2xl font-bold mb-4">About Blooming Oasis</h2><div class="grid gap-6 md:grid-cols-2 items-center"><div><p>Blooming Oasis is an online plant store started by people who love bringing nature indoors. We grow and choose healthy plants, pack them with care, and help you keep them thriving.</p><a href="pages/about.html" class="btn btn-outline btn-primary mt-4">Read our story</a></div><div><img src="images/founder-1.svg" alt="Blooming Oasis team" width="600" height="400" loading="lazy" class="w-full h-56 object-cover rounded-box"></div></div></section>
+  </main>
+  <footer class="footer footer-center bg-base-200 text-base-content p-6">
+    <nav class="grid grid-flow-col gap-4"><a class="link link-hover" href="index.html">Home</a><a class="link link-hover" href="pages/product.html">Products</a><a class="link link-hover" href="pages/about.html">About Us</a><a class="link link-hover" href="pages/contact.html">Contact Us</a></nav>
+    <p>© 2026 Blooming Oasis. Online plant store (demo project). Photos: Wikimedia Commons, <a class="link" href="images/CREDITS.txt">image credits</a>.</p>
+  </footer>
+  <script src="js/main.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</body>
+</html>

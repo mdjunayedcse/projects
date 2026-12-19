@@ -1,0 +1,22 @@
+/* External stylesheet.
+   Used only for the team members list (spec requirement 5: no framework help). */
+.team-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.team-list li {
+  background-color: #ecfccb;
+  border: 2px solid #4d7c0f;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.team-list li:hover {
+  background-color: #bef264;
+}

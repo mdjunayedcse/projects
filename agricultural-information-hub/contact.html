@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Experts | Agricultural Information Hub</title>
+  <meta name="description" content="Contact agricultural experts and extension services for crop advice and pest identification." />
+  <meta name="keywords" content="contact agricultural experts, extension services, farming advice" />
+  <meta name="author" content="Agricultural Information Hub" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Contact Experts | Agricultural Information Hub" />
+  <meta property="og:description" content="Contact agricultural experts and extension services for crop advice and pest identification." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Agricultural Information Hub",
+    "description": "Contact agricultural experts and extension services for crop advice and pest identification.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="guides.html">Farming Guides</a></li>
+            <li><a href="crops.html">Crop Details</a></li>
+            <li><a href="pests.html">Pest Control</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold text-primary">AgriHub</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="guides.html">Farming Guides</a></li>
+          <li><a href="crops.html">Crop Details</a></li>
+          <li><a href="pests.html">Pest Control</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Ask an Expert</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="mb-8">
+        <h1 class="text-3xl md:text-4xl font-bold">Contact Agricultural Experts</h1>
+        <p class="text-base-content/70 mt-1">Submit inquiries, ask for crop advice, or attach photos for pest identification.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2 card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <form id="contactForm" class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <label class="form-control w-full">
+                  <div class="label"><span class="label-text font-medium">Full Name *</span></div>
+                  <input type="text" id="name" placeholder="Enter your name" class="input input-bordered w-full" required />
+                </label>
+
+                <label class="form-control w-full">
+                  <div class="label"><span class="label-text font-medium">Email Address *</span></div>
+                  <input type="email" id="email" placeholder="you@example.com" class="input input-bordered w-full" required />
+                </label>
+              </div>
+
+              <label class="form-control w-full">
+                <div class="label"><span class="label-text font-medium">Subject *</span></div>
+                <select id="subject" class="select select-bordered w-full" required>
+                  <option value="" disabled selected>Select a topic</option>
+                  <option value="Farming Guide">Farming Guide / Practice Question</option>
+                  <option value="Crop Issue">Crop Cultivation &amp; Soil Advice</option>
+                  <option value="Pest Control">Pest / Disease Identification</option>
+                  <option value="Livestock">Livestock Health &amp; Care</option>
+                  <option value="Other">Other Inquiry</option>
+                </select>
+              </label>
+
+              <label class="form-control w-full">
+                <div class="label"><span class="label-text font-medium">Message *</span></div>
+                <textarea id="message" class="textarea textarea-bordered h-28" placeholder="Describe your question, crop, or pest symptoms..." required></textarea>
+              </label>
+
+              <label class="form-control w-full">
+                <div class="label">
+                  <span class="label-text font-medium">Attachment (Optional)</span>
+                  <span class="label-text-alt">Images or PDF/DOC</span>
+                </div>
+                <input type="file" id="attachment" class="file-input file-input-bordered w-full" accept="image/*,.pdf,.doc,.docx" />
+              </label>
+
+              <button type="submit" class="btn btn-primary w-full md:w-auto">Submit Inquiry</button>
+            </form>
+
+            <div id="formAlert" role="alert" class="alert alert-success mt-4 hidden">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 shrink-0 stroke-current" fill="none" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span id="formAlertText">Thank you! Your inquiry has been recorded.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card bg-base-200 border border-base-300 h-fit">
+          <div class="card-body space-y-4">
+            <h2 class="card-title text-lg">Extension Services Directory</h2>
+            <p class="text-sm text-base-content/80">Reach our regional advisors directly during office hours for urgent field support.</p>
+
+            <div class="text-sm space-y-3">
+              <div>
+                <p class="font-semibold">Helpline (Mon–Fri, 8 AM – 5 PM)</p>
+                <p class="text-base-content/80">+880 1700-000000 / 16123</p>
+              </div>
+              <div>
+                <p class="font-semibold">Email Advisory</p>
+                <p class="text-base-content/80">advisory@agrihub.local</p>
+              </div>
+              <div>
+                <p class="font-semibold">Office Address</p>
+                <p class="text-base-content/80">Agricultural Extension Center, Farmgate, Dhaka</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Agricultural Information Hub (AgriHub)</p>
+      <p class="text-sm text-base-content/70">Practical resources for farmers and agriculture enthusiasts. &copy; 2026 AgriHub.</p>
+    </aside>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

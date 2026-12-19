@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="winter">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Md Junayed Portfolio</title>
+  <meta name="description" content="Personal information, education, special skills, certifications, and working experience." />
+  <meta name="keywords" content="portfolio, resume, CSE, Md Junayed, web development certifications, work experience" />
+  <meta name="author" content="Md Junayed" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Portfolio | Md Junayed Portfolio" />
+  <meta property="og:description" content="Personal information, education, special skills, certifications, and working experience." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Md Junayed",
+    "email": "mdjunayed601@gmail.com",
+    "jobTitle": "Web Developer & Software Engineer",
+    "description": "Personal information, education, special skills, certifications, and working experience.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Responsive Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html" class="active">Portfolio</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold text-primary hover:bg-base-200">Junayed.dev</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+          <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+          <li><a href="portfolio.html" class="hover:text-primary transition-colors active font-semibold">Portfolio</a></li>
+          <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+          <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm hover:scale-105 transition-transform">Hire Me</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="bg-base-200 border-b border-base-300 py-12 px-4">
+      <div class="max-w-7xl mx-auto">
+        <h1 class="text-3xl md:text-4xl font-bold">Portfolio &amp; Resume</h1>
+        <p class="text-base-content/70 mt-2">Personal information, education, special skills, certifications, and working experience.</p>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 py-12 space-y-10">
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Personal Information</h2>
+        <div class="overflow-x-auto border border-base-300 rounded-box">
+          <table class="table table-zebra">
+            <tbody>
+              <tr><th class="w-48">Full Name</th><td>Md Junayed</td></tr>
+              <tr><th>Date of Birth</th><td>May 14, 2000</td></tr>
+              <tr><th>Nationality</th><td>Bangladeshi</td></tr>
+              <tr><th>Address</th><td>Jurain Khandokar Road, Dhaka, Bangladesh</td></tr>
+              <tr><th>Phone</th><td>+880 1700-000000</td></tr>
+              <tr><th>Email</th><td>mdjunayed601@gmail.com</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Education</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="card bg-base-100 border border-base-300 shadow-sm">
+            <div class="card-body">
+              <span class="badge badge-primary badge-outline w-fit">2020 – 2024</span>
+              <h3 class="card-title mt-1">B.Sc. in Computer Science &amp; Engineering (CSE)</h3>
+              <p class="text-sm text-base-content/80">Dhaka, Bangladesh</p>
+              <p class="text-xs text-base-content/60">Focus on Web Technologies, Database Systems, and Software Engineering.</p>
+            </div>
+          </article>
+          <article class="card bg-base-100 border border-base-300 shadow-sm">
+            <div class="card-body">
+              <span class="badge badge-outline w-fit">2018 – 2020</span>
+              <h3 class="card-title mt-1">Higher Secondary Certificate (HSC) — Science</h3>
+              <p class="text-sm text-base-content/80">Dhaka Board</p>
+              <p class="text-xs text-base-content/60">Completed with focus on Mathematics, Physics, and ICT.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Special Skills</h2>
+        <div class="flex flex-wrap gap-2">
+          <span class="badge badge-lg badge-primary">HTML5</span>
+          <span class="badge badge-lg badge-primary">Tailwind CSS</span>
+          <span class="badge badge-lg badge-primary">DaisyUI</span>
+          <span class="badge badge-lg badge-secondary">JavaScript</span>
+          <span class="badge badge-lg badge-outline">Responsive UI</span>
+          <span class="badge badge-lg badge-outline">Form Validation</span>
+          <span class="badge badge-lg badge-outline">On-Page SEO</span>
+          <span class="badge badge-lg badge-outline">Git &amp; GitHub</span>
+          <span class="badge badge-lg badge-outline">Debugging &amp; QA</span>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Training &amp; Certifications</h2>
+        <p class="text-sm text-base-content/70 mb-4">Click any certificate to view full details in a modal window.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="card bg-base-200 border border-base-300">
+            <div class="card-body">
+              <h3 class="card-title text-base">Responsive Web Design</h3>
+              <p class="text-xs text-base-content/70">freeCodeCamp &bull; 2024</p>
+              <div class="card-actions justify-end mt-2">
+                <button type="button" class="btn btn-sm btn-primary" onclick="certModal1.showModal()">View Certificate</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-200 border border-base-300">
+            <div class="card-body">
+              <h3 class="card-title text-base">JavaScript Algorithms &amp; Data Structures</h3>
+              <p class="text-xs text-base-content/70">freeCodeCamp &bull; 2024</p>
+              <div class="card-actions justify-end mt-2">
+                <button type="button" class="btn btn-sm btn-primary" onclick="certModal2.showModal()">View Certificate</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-200 border border-base-300">
+            <div class="card-body">
+              <h3 class="card-title text-base">Web Design &amp; Frontend Development</h3>
+              <p class="text-xs text-base-content/70">Skills Development Training &bull; 2025</p>
+              <div class="card-actions justify-end mt-2">
+                <button type="button" class="btn btn-sm btn-primary" onclick="certModal3.showModal()">View Certificate</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Working Experience</h2>
+        <div class="space-y-4">
+          <article class="card bg-base-100 border border-base-300 shadow-sm">
+            <div class="card-body">
+              <div class="flex flex-wrap justify-between items-center gap-2">
+                <h3 class="card-title">Frontend Web Developer — Freelance</h3>
+                <span class="badge badge-sm badge-primary">2024 – Present</span>
+              </div>
+              <ul class="list-disc list-inside text-sm text-base-content/80 space-y-1 mt-1">
+                <li>Built multi-page responsive websites using HTML5, Tailwind CSS, DaisyUI, and vanilla JavaScript.</li>
+                <li>Implemented client-side form validation, interactive FAQs, modals, and mobile navigation.</li>
+                <li>Improved page speed and SEO using semantic tags, meta descriptions, and lazy-loaded images.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card bg-base-100 border border-base-300 shadow-sm">
+            <div class="card-body">
+              <div class="flex flex-wrap justify-between items-center gap-2">
+                <h3 class="card-title">Junior Web Intern — Dhaka Tech Studio</h3>
+                <span class="badge badge-sm badge-outline">2023 – 2024</span>
+              </div>
+              <ul class="list-disc list-inside text-sm text-base-content/80 space-y-1 mt-1">
+                <li>Assisted in converting UI mockups into responsive layouts across mobile and desktop viewports.</li>
+                <li>Tested cross-browser compatibility and fixed layout bugs reported by QA.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="certModal1" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg">Responsive Web Design Certification</h3>
+        <p class="py-3 text-sm text-base-content/80">
+          <strong>Issuer:</strong> freeCodeCamp<br />
+          <strong>Year:</strong> 2024<br />
+          <strong>Coverage:</strong> HTML5, CSS3, Flexbox, CSS Grid, Accessibility, and Mobile-First Layouts.
+        </p>
+        <div class="modal-action"><form method="dialog"><button class="btn btn-sm">Close</button></form></div>
+      </div>
+      <form method="dialog" class="modal-backdrop"><button>close</button></form>
+    </dialog>
+
+    <dialog id="certModal2" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg">JavaScript Algorithms &amp; Data Structures</h3>
+        <p class="py-3 text-sm text-base-content/80">
+          <strong>Issuer:</strong> freeCodeCamp<br />
+          <strong>Year:</strong> 2024<br />
+          <strong>Coverage:</strong> ES6+, DOM Manipulation, Form Validation, Functional &amp; Object-Oriented Programming.
+        </p>
+        <div class="modal-action"><form method="dialog"><button class="btn btn-sm">Close</button></form></div>
+      </div>
+      <form method="dialog" class="modal-backdrop"><button>close</button></form>
+    </dialog>
+
+    <dialog id="certModal3" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg">Web Design &amp; Frontend Development</h3>
+        <p class="py-3 text-sm text-base-content/80">
+          <strong>Issuer:</strong> Skills Development Training Program<br />
+          <strong>Year:</strong> 2025<br />
+          <strong>Coverage:</strong> Tailwind CSS, DaisyUI Components, Cross-Browser QA, and Local Server Deployment.
+        </p>
+        <div class="modal-action"><form method="dialog"><button class="btn btn-sm">Close</button></form></div>
+      </div>
+      <form method="dialog" class="modal-backdrop"><button>close</button></form>
+    </dialog>
+  </main>
+
+  <!-- Footer (Available on all pages with Live Date & Time) -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <nav class="grid grid-flow-col gap-4 text-sm">
+      <a href="index.html" class="link link-hover hover:text-primary">Home</a>
+      <a href="about.html" class="link link-hover hover:text-primary">About</a>
+      <a href="portfolio.html" class="link link-hover hover:text-primary">Portfolio</a>
+      <a href="services.html" class="link link-hover hover:text-primary">Services</a>
+      <a href="contact.html" class="link link-hover hover:text-primary">Contact</a>
+    </nav>
+    <aside>
+      <p class="font-semibold">Md Junayed — Personal Portfolio</p>
+      <p class="text-xs text-base-content/70">Live Date &amp; Time: <span id="liveDateTime" class="font-medium text-base-content">Loading...</span></p>
+      <p class="text-xs text-base-content/60">&copy; 2026 Md Junayed. All rights reserved.</p>
+    </aside>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

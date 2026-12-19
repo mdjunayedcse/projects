@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Liberation War Archive</title>
+  <meta name="description" content="An online archive preserving the history, documents, interviews, and photographs of the 1971 Liberation War of Bangladesh." />
+  <meta name="keywords" content="Liberation War Archive, Bangladesh 1971, Mukti Bahini, historical documents, interviews, photographs" />
+  <meta name="author" content="Liberation War Archive" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Home | Liberation War Archive" />
+  <meta property="og:description" content="An online archive preserving the history, documents, interviews, and photographs of the 1971 Liberation War of Bangladesh." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "An online archive preserving the history, documents, interviews, and photographs of the 1971 Liberation War of Bangladesh.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-lg md:text-xl font-bold text-primary">Liberation War Archive</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="documents.html">Documents</a></li>
+          <li><a href="interviews.html">Interviews</a></li>
+          <li><a href="gallery.html">Photographs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Contribute</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="hero bg-base-200 py-16 px-4 border-b border-base-300">
+      <div class="hero-content text-center max-w-3xl">
+        <div>
+          <span class="badge badge-primary badge-outline mb-4">Bangladesh 1971 Historical Archive</span>
+          <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Preserving the Memory of the Liberation War</h1>
+          <p class="py-6 text-base md:text-lg text-base-content/80">
+            An online repository dedicated to documenting the history, sacrifices, and resilience of the 1971 Liberation War of Bangladesh. Explore historical treaties and declarations, listen to eyewitness testimonies, view curated photographs, and contribute materials to preserve our shared heritage.
+          </p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <a href="documents.html" class="btn btn-primary">Browse Documents</a>
+            <a href="gallery.html" class="btn btn-outline">View Photo Gallery</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Sections -->
+    <section class="max-w-7xl mx-auto px-4 py-14" aria-label="Featured archive collections">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-bold">Featured Collections</h2>
+        <p class="text-base-content/70 mt-2">Core historical records organized for students, researchers, and the public.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <span class="badge badge-neutral badge-sm mb-1">Documents</span>
+            <h3 class="card-title text-primary">Historical Documents</h3>
+            <p class="text-sm text-base-content/80">Access the Proclamation of Independence, official correspondence, treaties, and sector reports categorized by type and date.</p>
+            <div class="card-actions justify-end mt-4">
+              <a href="documents.html" class="btn btn-sm btn-outline btn-primary">Explore Catalog &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <span class="badge badge-neutral badge-sm mb-1">Testimonies</span>
+            <h3 class="card-title text-primary">Recorded Interviews</h3>
+            <p class="text-sm text-base-content/80">Hear firsthand accounts from freedom fighters, war correspondents, and civilians with biographical profiles and summaries.</p>
+            <div class="card-actions justify-end mt-4">
+              <a href="interviews.html" class="btn btn-sm btn-outline btn-primary">Listen &amp; Watch &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm">
+          <div class="card-body">
+            <span class="badge badge-neutral badge-sm mb-1">Photography</span>
+            <h3 class="card-title text-primary">Photographs Gallery</h3>
+            <p class="text-sm text-base-content/80">View curated images of key events, historic locations, and people with zoom previews and direct download options.</p>
+            <div class="card-actions justify-end mt-4">
+              <a href="gallery.html" class="btn btn-sm btn-outline btn-primary">Open Gallery &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contribution Callout -->
+    <section class="max-w-7xl mx-auto px-4 pb-12">
+      <div class="card bg-base-200 border border-base-300">
+        <div class="card-body flex-col md:flex-row items-center justify-between gap-4">
+          <div>
+            <h2 class="card-title text-2xl">Help Expand the Archive</h2>
+            <p class="text-sm text-base-content/80">Have historical letters, family photographs, or recordings from 1971? Submit them directly to our archivists.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary shrink-0">Contribute Material</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Liberation War Archive of Bangladesh (1971)</p>
+      <p class="text-sm text-base-content/70">Preserving historical documents, testimonies, and photographs for future generations. &copy; 2026 Liberation War Archive.</p>
+    </aside>
+  </footer>
+</body>
+</html>

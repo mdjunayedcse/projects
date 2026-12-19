@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="garden">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monstera deliciosa | Blooming Oasis</title>
+  <meta name="description" content="Buy a Monstera deliciosa: sizes, light and watering needs, toxicity, repotting, plus pot and stand add-ons.">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="min-h-screen flex flex-col bg-base-100 text-base-content">
+  <div class="bg-neutral text-neutral-content text-xs text-center py-1">Today: <span id="datetime"></span></div>
+  <header class="sticky top-0 z-50 bg-base-100 shadow-sm">
+    <div class="navbar max-w-7xl mx-auto px-4">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"><li><a href="../index.html" class="">Home</a></li><li><a href="../pages/product.html" class="active" aria-current="page">Products</a></li><li><a href="../pages/about.html" class="">About Us</a></li><li><a href="../pages/contact.html" class="">Contact Us</a></li></ul>
+        </div>
+        <a href="../index.html" class="btn btn-ghost text-xl text-primary">🪴 Blooming Oasis</a>
+      </div>
+      <div class="navbar-end"><a href="../pages/product.html" class="btn btn-primary btn-sm">Shop Monstera</a></div>
+    </div>
+    <nav class="hidden lg:block bg-base-200" aria-label="Main navigation"><ul class="menu menu-horizontal w-full p-0 font-medium"><li class="flex-1"><a href="../index.html" class="justify-center hover:bg-primary hover:text-primary-content">Home</a></li><li class="flex-1"><a href="../pages/product.html" class="justify-center hover:bg-primary hover:text-primary-content active" aria-current="page">Products</a></li><li class="flex-1"><a href="../pages/about.html" class="justify-center hover:bg-primary hover:text-primary-content">About Us</a></li><li class="flex-1"><a href="../pages/contact.html" class="justify-center hover:bg-primary hover:text-primary-content">Contact Us</a></li></ul></nav>
+  </header>
+  <main id="main" class="flex-1">
+<section class="bg-base-200 py-10"><div class="max-w-7xl mx-auto px-4"><h1 class="text-3xl md:text-4xl font-bold">Monstera deliciosa</h1><p class="mt-2 max-w-3xl">A statement houseplant with large, glossy leaves that split as it matures.</p></div></section><section class="max-w-7xl mx-auto px-4 py-10"><div class="grid gap-8 lg:grid-cols-2"><div class="space-y-4"><img src="../images/monstera.jpg" alt="Monstera deliciosa" width="600" height="400" loading="lazy" class="w-full h-72 object-cover rounded-box"><video controls preload="metadata" class="w-full rounded-box" poster="../images/monstera.jpg">
+  <source src="../videos/monstera-growth.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<p class="text-sm mt-2">Monstera growth stages and care routine (short video).</p></div><div><form id="cart-form" class="card bg-base-200"><div class="card-body">
+  <h2 class="card-title">Choose your options</h2>
+  <fieldset><legend class="font-semibold">Plant size</legend><label class="label cursor-pointer justify-start gap-3"><input type="radio" name="size" class="radio radio-primary" data-price="24" data-label="Small (12 cm pot)"><span class="label-text">Small (12 cm pot) — $24</span></label><label class="label cursor-pointer justify-start gap-3"><input type="radio" name="size" class="radio radio-primary" data-price="39" data-label="Medium (17 cm pot)" checked><span class="label-text">Medium (17 cm pot) — $39</span></label><label class="label cursor-pointer justify-start gap-3"><input type="radio" name="size" class="radio radio-primary" data-price="79" data-label="Large (25 cm pot)"><span class="label-text">Large (25 cm pot) — $79</span></label></fieldset>
+  <label class="form-control w-full"><div class="label"><span class="label-text">Add a plant pot</span></div><select name="pot" class="select select-bordered w-full"><option data-price="0" data-label="No pot" selected>No pot</option><option data-price="10" data-label="Terracotta pot">Terracotta pot (+$10)</option><option data-price="14" data-label="White ceramic pot">White ceramic pot (+$14)</option></select></label>
+  <label class="form-control w-full"><div class="label"><span class="label-text">Add a plant stand</span></div><select name="stand" class="select select-bordered w-full"><option data-price="0" data-label="No stand" selected>No stand</option><option data-price="25" data-label="Wooden plant stand">Wooden plant stand (+$25)</option><option data-price="30" data-label="Metal plant stand">Metal plant stand (+$30)</option></select></label>
+  <p class="text-lg font-bold">Total: <span id="total">$0.00</span></p>
+  <div class="card-actions"><button type="submit" class="btn btn-primary w-full">Add to Cart</button></div>
+</div></form>
+<dialog id="cart-modal" class="modal"><div class="modal-box"><h3 class="font-bold text-lg">Added to cart</h3>
+  <p class="py-3" id="cart-summary"></p>
+  <div class="modal-action"><form method="dialog"><button class="btn btn-primary">Continue shopping</button></form></div></div></dialog></div></div></section><section class="max-w-7xl mx-auto px-4 pb-10"><h2 class="text-2xl font-bold mb-4">Plant details</h2><div class="overflow-x-auto"><table class="table">
+<tbody>
+<tr><th class="w-40">Light</th><td>Bright, indirect light. Avoid hot afternoon sun on the leaves. It tolerates medium light with slower growth.</td></tr>
+<tr><th>Watering</th><td>Water when the top 2 to 5 cm (1 to 2 in) of soil is dry, usually every 1 to 2 weeks. Water less in winter. Always use a pot with drainage.</td></tr>
+<tr><th>Toxicity</th><td><span class="badge badge-error">Toxic to pets</span> Chewing can irritate the mouth and cause drooling and vomiting in cats, dogs and people. Keep out of reach and call a vet if your pet eats it.</td></tr>
+<tr><th>Repotting</th><td>Every 1 to 2 years in spring or early summer, when roots circle the pot or show at the drainage holes. Use a pot 2 to 5 cm (1 to 2 in) wider and a chunky, well-draining mix. A moss pole helps it climb.</td></tr>
+</tbody></table></div></section><section class="max-w-7xl mx-auto px-4 pb-12"><h2 class="text-2xl font-bold mb-4">Plant Parent Tips</h2><div class="grid gap-6 lg:grid-cols-2">
+  <div><h3 class="text-lg font-semibold mb-2">Community tips</h3><div id="tips-list" class="space-y-2"><div class="chat chat-start"><div class="chat-image avatar"><div class="w-10 rounded-full"><img src="../images/user-1.svg" alt="Sam"></div></div><div class="chat-header">Sam</div><div class="chat-bubble">My monstera got its first split leaves after I added a moss pole and moved it closer to the window.</div></div><div class="chat chat-start"><div class="chat-image avatar"><div class="w-10 rounded-full"><img src="../images/user-2.svg" alt="Lina"></div></div><div class="chat-header">Lina</div><div class="chat-bubble">I water mine every 10 days in summer and every 3 weeks in winter. Check the soil first.</div></div></div></div>
+  <form id="tip-form" class="card bg-base-200"><div class="card-body">
+    <h3 class="card-title">Share your care experience</h3>
+    <label class="form-control w-full"><div class="label"><span class="label-text">Your name</span></div><input type="text" name="author" class="input input-bordered w-full" required></label>
+    <label class="form-control w-full"><div class="label"><span class="label-text">Your tip</span></div><textarea name="tip" class="textarea textarea-bordered h-24" required></textarea></label>
+    <label class="form-control w-full"><div class="label"><span class="label-text">Photo (optional)</span></div><input type="file" name="photo" accept="image/*" class="file-input file-input-bordered w-full"></label>
+    <div class="card-actions justify-end"><button type="submit" class="btn btn-primary">Post tip</button></div>
+  </div></form>
+</div></section>
+  </main>
+  <footer class="footer footer-center bg-base-200 text-base-content p-6">
+    <nav class="grid grid-flow-col gap-4"><a class="link link-hover" href="../index.html">Home</a><a class="link link-hover" href="../pages/product.html">Products</a><a class="link link-hover" href="../pages/about.html">About Us</a><a class="link link-hover" href="../pages/contact.html">Contact Us</a></nav>
+    <p>© 2026 Blooming Oasis. Online plant store (demo project). Photos: Wikimedia Commons, <a class="link" href="../images/CREDITS.txt">image credits</a>.</p>
+  </footer>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/product.js" defer></script>
+</body>
+</html>

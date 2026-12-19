@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farming Guides | Agricultural Information Hub</title>
+  <meta name="description" content="Step-by-step farming guides categorized by season, farming method, and crop type." />
+  <meta name="keywords" content="farming guides, wet season farming, drip irrigation, composting, seedling nursery" />
+  <meta name="author" content="Agricultural Information Hub" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Farming Guides | Agricultural Information Hub" />
+  <meta property="og:description" content="Step-by-step farming guides categorized by season, farming method, and crop type." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Agricultural Information Hub",
+    "description": "Step-by-step farming guides categorized by season, farming method, and crop type.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="guides.html" class="active">Farming Guides</a></li>
+            <li><a href="crops.html">Crop Details</a></li>
+            <li><a href="pests.html">Pest Control</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold text-primary">AgriHub</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="guides.html" class="active">Farming Guides</a></li>
+          <li><a href="crops.html">Crop Details</a></li>
+          <li><a href="pests.html">Pest Control</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Ask an Expert</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-bold">Farming Guides</h1>
+          <p class="text-base-content/70 mt-1">Filter by category to view step-by-step instructions and best practices.</p>
+        </div>
+
+        <div class="join flex-wrap" role="group" aria-label="Filter farming guides">
+          <button type="button" class="btn btn-sm join-item btn-primary guide-filter" data-filter="all">All</button>
+          <button type="button" class="btn btn-sm join-item guide-filter" data-filter="season">By Season</button>
+          <button type="button" class="btn btn-sm join-item guide-filter" data-filter="method">By Method</button>
+          <button type="button" class="btn btn-sm join-item guide-filter" data-filter="crop">By Crop Type</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="card bg-base-100 border border-base-300 shadow-sm guide-card" data-category="season">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-secondary badge-outline">Season: Monsoon / Wet</span>
+              <span class="text-xs text-base-content/60">Grains</span>
+            </div>
+            <h2 class="card-title mt-1">Soil Preparation &amp; Water Management for Wet Season</h2>
+            <p class="text-sm text-base-content/80">Prepare low-lying fields efficiently to prevent waterlogging and support healthy root growth.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="Toggle wet season instructions" />
+              <div class="collapse-title font-medium text-sm">View Step-by-Step Instructions</div>
+              <div class="collapse-content text-sm space-y-2">
+                <ol class="list-decimal list-inside space-y-1">
+                  <li><strong>Clear residue:</strong> Remove old weeds and crop stubble 2 weeks before plowing.</li>
+                  <li><strong>Deep tillage:</strong> Plow 15–20 cm deep to improve soil aeration and drainage.</li>
+                  <li><strong>Soil testing:</strong> Check pH (ideal 5.5–6.5 for rice) and apply lime if acidic.</li>
+                  <li><strong>Drainage channels:</strong> Dig shallow perimeter trenches to redirect excess rainwater.</li>
+                </ol>
+                <p class="text-xs text-base-content/70 pt-1"><strong>Tip:</strong> Incorporate compost or green manure before flooding to boost organic matter.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm guide-card" data-category="method">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-accent badge-outline">Method: Drip Irrigation</span>
+              <span class="text-xs text-base-content/60">All Seasons</span>
+            </div>
+            <h2 class="card-title mt-1">Setting Up Low-Cost Drip Irrigation</h2>
+            <p class="text-sm text-base-content/80">Save up to 50% water while delivering moisture directly to plant root zones.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="Toggle drip irrigation instructions" />
+              <div class="collapse-title font-medium text-sm">View Step-by-Step Instructions</div>
+              <div class="collapse-content text-sm space-y-2">
+                <ol class="list-decimal list-inside space-y-1">
+                  <li><strong>Plan layout:</strong> Measure row lengths and place an elevated water tank (1–2 m high).</li>
+                  <li><strong>Install filter:</strong> Attach a mesh filter at the tank outlet to prevent clogged emitters.</li>
+                  <li><strong>Lay mainlines &amp; laterals:</strong> Run sub-main pipes along rows and place drip lines beside roots.</li>
+                  <li><strong>Test flow:</strong> Flush the end caps first, then close and check for uniform dripping.</li>
+                </ol>
+                <p class="text-xs text-base-content/70 pt-1"><strong>Tip:</strong> Irrigate early in the morning to minimize evaporation losses.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm guide-card" data-category="method">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-primary badge-outline">Method: Organic</span>
+              <span class="text-xs text-base-content/60">Soil Health</span>
+            </div>
+            <h2 class="card-title mt-1">Making Nutrient-Rich Farm Compost</h2>
+            <p class="text-sm text-base-content/80">Turn crop residues and livestock manure into natural fertilizer within 60–90 days.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="Toggle composting instructions" />
+              <div class="collapse-title font-medium text-sm">View Step-by-Step Instructions</div>
+              <div class="collapse-content text-sm space-y-2">
+                <ol class="list-decimal list-inside space-y-1">
+                  <li><strong>Layer materials:</strong> Alternate dry "brown" waste (straw) with moist "green" waste (manure/leaves) at a 3:1 ratio.</li>
+                  <li><strong>Maintain moisture:</strong> Keep the pile as damp as a wrung-out sponge.</li>
+                  <li><strong>Turn regularly:</strong> Aerate the pile every 10–14 days to speed decomposition.</li>
+                  <li><strong>Harvest compost:</strong> Ready when dark, crumbly, and earthy-smelling.</li>
+                </ol>
+                <p class="text-xs text-base-content/70 pt-1"><strong>Tip:</strong> Avoid adding diseased plant stems to prevent spreading pathogens.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 border border-base-300 shadow-sm guide-card" data-category="crop">
+          <div class="card-body">
+            <div class="flex items-center justify-between gap-2">
+              <span class="badge badge-warning badge-outline">Crop Type: Vegetables</span>
+              <span class="text-xs text-base-content/60">Winter / Dry</span>
+            </div>
+            <h2 class="card-title mt-1">Seedling Nursery Management for Vegetables</h2>
+            <p class="text-sm text-base-content/80">Raise strong, disease-free tomato, chili, and cabbage seedlings before transplanting.</p>
+            <div class="collapse collapse-arrow bg-base-200 mt-3 rounded-box">
+              <input type="checkbox" aria-label="Toggle nursery instructions" />
+              <div class="collapse-title font-medium text-sm">View Step-by-Step Instructions</div>
+              <div class="collapse-content text-sm space-y-2">
+                <ol class="list-decimal list-inside space-y-1">
+                  <li><strong>Prepare raised beds:</strong> Build 15 cm high beds using fine soil mixed with sieved compost.</li>
+                  <li><strong>Sow evenly:</strong> Plant seeds shallowly in rows spaced 10 cm apart and cover lightly.</li>
+                  <li><strong>Shade &amp; water:</strong> Protect young shoots from harsh sun and water gently with a rose can.</li>
+                  <li><strong>Harden off:</strong> Reduce watering slightly 5 days before transplanting to strengthen stems.</li>
+                </ol>
+                <p class="text-xs text-base-content/70 pt-1"><strong>Tip:</strong> Transplant in the late afternoon to reduce shock.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Agricultural Information Hub (AgriHub)</p>
+      <p class="text-sm text-base-content/70">Practical resources for farmers and agriculture enthusiasts. &copy; 2026 AgriHub.</p>
+    </aside>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

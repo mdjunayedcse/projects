@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crop Details | Agricultural Information Hub</title>
+  <meta name="description" content="Comprehensive crop profiles for grains, fruits, vegetables, and cash crops." />
+  <meta name="keywords" content="crop details, rice, wheat, mango, banana, tomato, potato, tea, cotton" />
+  <meta name="author" content="Agricultural Information Hub" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Crop Details | Agricultural Information Hub" />
+  <meta property="og:description" content="Comprehensive crop profiles for grains, fruits, vegetables, and cash crops." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Agricultural Information Hub",
+    "description": "Comprehensive crop profiles for grains, fruits, vegetables, and cash crops.",
+    "url": "http://localhost:8000/"
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+
+  <!-- Navigation Bar (DaisyUI Navbar + Mobile Dropdown) -->
+  <header class="sticky top-0 z-50 bg-base-100 border-b border-base-300 shadow-sm">
+    <nav class="navbar max-w-7xl mx-auto px-4" aria-label="Main navigation">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow border border-base-200">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="guides.html">Farming Guides</a></li>
+            <li><a href="crops.html" class="active">Crop Details</a></li>
+            <li><a href="pests.html">Pest Control</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold text-primary">AgriHub</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium gap-1">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="guides.html">Farming Guides</a></li>
+          <li><a href="crops.html" class="active">Crop Details</a></li>
+          <li><a href="pests.html">Pest Control</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a href="contact.html" class="btn btn-primary btn-sm">Ask an Expert</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow">
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <div class="mb-8">
+        <h1 class="text-3xl md:text-4xl font-bold">Crop Details</h1>
+        <p class="text-base-content/70 mt-1">Browse major crop categories for varieties, cultivation methods, soil needs, nutrition, and uses.</p>
+      </div>
+
+      <div role="tablist" class="tabs tabs-bordered">
+        <!-- Tab 1: Grains -->
+        <input type="radio" name="crop_tabs" role="tab" class="tab font-semibold" aria-label="Grains" checked="checked" />
+        <div role="tabpanel" class="tab-content pt-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=70" alt="Golden rice grains" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Rice <span class="badge badge-sm badge-ghost">Grain</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Basmati, IRRI-6, BRRI Dhan, Jasmine</li>
+                  <li><strong>Soil:</strong> Clay or clay-loam soil retaining water (pH 5.5–6.5)</li>
+                  <li><strong>Cultivation:</strong> Transplant 25–30 day old seedlings with 20x20 cm spacing</li>
+                  <li><strong>Harvesting:</strong> 110–140 days when 80% of grains turn golden yellow</li>
+                  <li><strong>Nutrition (per 100g):</strong> ~130 kcal, 28g carbs, 2.7g protein</li>
+                  <li><strong>Uses:</strong> Staple food, rice flour, bran oil, livestock straw feed</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=70" alt="Mature wheat crop" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Wheat <span class="badge badge-sm badge-ghost">Grain</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Durum, Hard Red Winter, Soft White</li>
+                  <li><strong>Soil:</strong> Well-drained loamy soil rich in humus (pH 6.0–7.0)</li>
+                  <li><strong>Cultivation:</strong> Sow in cool season at 3–5 cm depth; irrigate at crown-root stage</li>
+                  <li><strong>Harvesting:</strong> 120–150 days when grain moisture drops below 14%</li>
+                  <li><strong>Nutrition (per 100g):</strong> ~340 kcal, 72g carbs, 13g protein, fiber</li>
+                  <li><strong>Uses:</strong> Flour for bread/pasta, semolina, cereal, animal feed</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: Fruits -->
+        <input type="radio" name="crop_tabs" role="tab" class="tab font-semibold" aria-label="Fruits" />
+        <div role="tabpanel" class="tab-content pt-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=800&q=70" alt="Ripe mangoes" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Mango <span class="badge badge-sm badge-ghost">Fruit</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Alphonso, Himsagar, Langra, Kent</li>
+                  <li><strong>Soil:</strong> Deep, well-drained alluvial or sandy-loam soil (pH 5.5–7.5)</li>
+                  <li><strong>Cultivation:</strong> Plant grafted saplings 8–10 m apart; prune canopy after harvest</li>
+                  <li><strong>Harvesting:</strong> 90–120 days after flowering; hand-pick with small stem attached</li>
+                  <li><strong>Nutrition (per 100g):</strong> ~60 kcal, Vitamin C, Vitamin A, potassium</li>
+                  <li><strong>Uses:</strong> Fresh consumption, juices, jams, pickles, dried pulp</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=800&q=70" alt="Fresh yellow bananas" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Banana <span class="badge badge-sm badge-ghost">Fruit</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Cavendish, Sagar, Lady Finger, Plantain</li>
+                  <li><strong>Soil:</strong> Rich, well-drained loamy soil with high organic matter (pH 6.0–7.0)</li>
+                  <li><strong>Cultivation:</strong> Propagate via healthy suckers; space 2x2 m and stake heavy bunches</li>
+                  <li><strong>Harvesting:</strong> 9–12 months after planting when fingers become plump and rounded</li>
+                  <li><strong>Nutrition (per 100g):</strong> ~89 kcal, potassium, Vitamin B6, dietary fiber</li>
+                  <li><strong>Uses:</strong> Fresh fruit, cooking plantains, chips, smoothies, banana flour</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: Vegetables -->
+        <input type="radio" name="crop_tabs" role="tab" class="tab font-semibold" aria-label="Vegetables" />
+        <div role="tabpanel" class="tab-content pt-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=70" alt="Fresh red tomatoes" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Tomato <span class="badge badge-sm badge-ghost">Vegetable</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Roma, Cherry, Beefsteak, Hybrid Ratan</li>
+                  <li><strong>Soil:</strong> Well-drained sandy-loam soil rich in compost (pH 6.0–6.8)</li>
+                  <li><strong>Cultivation:</strong> Transplant seedlings 45–60 cm apart; provide stakes and mulch</li>
+                  <li><strong>Harvesting:</strong> 60–85 days after transplanting at breaker or fully red stage</li>
+                  <li><strong>Nutrition (per 100g):</strong> ~18 kcal, Vitamin C, lycopene, folate</li>
+                  <li><strong>Uses:</strong> Fresh salads, sauces, soups, paste, sun-dried tomatoes</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=70" alt="Harvested potatoes" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Potato <span class="badge badge-sm badge-ghost">Vegetable</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Russet, Yukon Gold, Cardinal, Diamant</li>
+                  <li><strong>Soil:</strong> Loose, well-drained sandy-loam soil (pH 5.2–6.4)</li>
+                  <li><strong>Cultivation:</strong> Plant certified seed tubers 10 cm deep in ridges; earth up soil around stems</li>
+                  <li><strong>Harvesting:</strong> 90–110 days when foliage yellows and skins set firmly</li>
+                  <li><strong>Nutrition (per 100g):</strong> ~77 kcal, potassium, Vitamin C, complex carbs</li>
+                  <li><strong>Uses:</strong> Boiled/baked staple, chips, starch, dehydrated flakes</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 4: Cash Crops -->
+        <input type="radio" name="crop_tabs" role="tab" class="tab font-semibold" aria-label="Cash Crops" />
+        <div role="tabpanel" class="tab-content pt-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&w=800&q=70" alt="Green tea leaves" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Tea <span class="badge badge-sm badge-ghost">Cash Crop</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Assam, Darjeeling, Green Leaf Clones</li>
+                  <li><strong>Soil:</strong> Acidic, well-drained hillside loam (pH 4.5–5.5)</li>
+                  <li><strong>Cultivation:</strong> Plant under light shade trees in humid regions with steady rainfall</li>
+                  <li><strong>Harvesting:</strong> Pluck the top "two leaves and a bud" every 7–14 days</li>
+                  <li><strong>Nutrition (brewed):</strong> Virtually 0 kcal, rich in antioxidants and L-theanine</li>
+                  <li><strong>Uses:</strong> Black, green, and oolong beverages, herbal extracts</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card bg-base-100 border border-base-300 shadow-sm">
+              <figure class="h-48 bg-base-200">
+                <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=800&q=70" alt="Cotton crop field" class="w-full h-full object-cover" loading="lazy" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Cotton <span class="badge badge-sm badge-ghost">Cash Crop</span></h2>
+                <ul class="text-sm space-y-1">
+                  <li><strong>Varieties:</strong> Upland, Pima, Short-Staple Hybrids</li>
+                  <li><strong>Soil:</strong> Deep black clay-loam or well-drained alluvial soil (pH 6.0–7.5)</li>
+                  <li><strong>Cultivation:</strong> Requires warm sunny days (25–35&deg;C) and dry weather during boll opening</li>
+                  <li><strong>Harvesting:</strong> 150–180 days when bolls split open revealing fluffy white fiber</li>
+                  <li><strong>Key Value:</strong> High-yield fiber and protein-rich seed byproducts</li>
+                  <li><strong>Uses:</strong> Textiles, clothing, cottonseed cooking oil, livestock meal</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer footer-center bg-base-200 text-base-content border-t border-base-300 p-6 mt-12">
+    <aside>
+      <p class="font-semibold">Agricultural Information Hub (AgriHub)</p>
+      <p class="text-sm text-base-content/70">Practical resources for farmers and agriculture enthusiasts. &copy; 2026 AgriHub.</p>
+    </aside>
+  </footer>
+</body>
+</html>
